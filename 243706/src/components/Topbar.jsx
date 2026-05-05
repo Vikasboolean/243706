@@ -2,8 +2,8 @@ function Topbar({ onMarkAllRead, onSimulateRuntimeUpdate }) {
   return (
     <header className="topbar">
       <div>
-        <p className="eyebrow">Runtime campus updates</p>
-        <h1>Placement notifications command center</h1>
+        <p className="eyebrow">Affordmed campus updates</p>
+        <h1>Placement notifications center</h1>
       </div>
       <div className="topbar-actions">
         <button type="button" onClick={onMarkAllRead}>
@@ -14,7 +14,7 @@ function Topbar({ onMarkAllRead, onSimulateRuntimeUpdate }) {
           type="button"
           onClick={onSimulateRuntimeUpdate}
         >
-          Send test update
+           update
         </button>
       </div>
     </header>
